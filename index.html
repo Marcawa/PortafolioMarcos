@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Marcos Romero | Portafolio</title>
-        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="cssHome/style.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     </head>
     <body>
@@ -67,13 +67,13 @@
                         </div>
                     </a>
 
-                    <a href="#educacion" class="hero-card color-green" title="Ir a Educación - Software">
+                    <a href="#edu-bachiller" class="hero-card color-green" title="Ir a Educación - Software">
                         <div class="hero-card-frame muesca-bl">
                             <span class="hero-card-title">Tecnólogo Superior en Desarrollo de Software</span>
                         </div>
                     </a>
 
-                    <a href="#educacion" class="hero-card color-cyan" title="Ir a Educación - Redes y Telecomunicaciones">
+                    <a href="#edu-software" class="hero-card color-cyan" title="Ir a Educación - Redes y Telecomunicaciones">
                         <div class="hero-card-frame muesca-tr">
                             <span class="hero-card-title">Tecnólogo Universitario en Gestión de Redes y Telecomunicaciones</span>
                         </div>
@@ -136,6 +136,7 @@
 
             <div class="dashboard-grid">
                 <div class="columna">
+
                     <section id="sobre-mi" class="bento-item area-sobre-mi">
                         <div class="about-content">
                             <h2 class="section-title">Sobre Mí</h2>
@@ -166,7 +167,7 @@
                         <div class="projects-subgrid">
                             
                             <article class="project-card">
-                                <a href="#" class="project-card-link">
+                                <a href="https://www.judicialmarc.somee.com/" class="project-card-link has-watermark bg-Judicial">
                                     <div class="project-card-top">
                                         <div class="project-icon-box card-cyan">
                                             <i class="fas fa-balance-scale"></i>
@@ -319,6 +320,7 @@
                 </div>
 
                 <div class="columna">
+
                     <section id="habilidades" class="bento-item area-habilidades">
                         <div class="skills-header">
                             <h2 class="section-title">Habilidades</h2>
@@ -383,7 +385,7 @@
                             <div class="timeline-level-group">
                                 <div class="timeline-level-label">Título de 2do Nivel</div>
                                 
-                                <article class="timeline-item" onclick="openModal('drive-bachillerato')">
+                                <article id="edu-bachiller" class="timeline-item" onclick="openModal('drive-bachillerato')">
                                     <div class="timeline-marker">
                                         <i class="fas fa-shield-alt"></i>
                                     </div>
@@ -413,7 +415,7 @@
                                 <div class="timeline-level-label">Título de 3er Nivel</div>
                                 
                                 <!-- Ítem A: Desarrollo de Software -->
-                                <article class="timeline-item"  onclick="openModal('drive-software')">
+                                <article id="edu-software" class="timeline-item"  onclick="openModal('drive-software')">
                                     <div class="timeline-marker">
                                         <i class="fas fa-graduation-cap"></i>
                                     </div>
@@ -439,7 +441,7 @@
                                 </article>
 
                                 <!-- Ítem B: Redes y Telecomunicaciones (Comparte el mismo nivel 3 sin repetir la etiqueta) -->
-                                <article class="timeline-item" onclick="openModal('drive-redes')">
+                                <article id="edu-redes" class="timeline-item" onclick="openModal('drive-redes')">
                                     <div class="timeline-marker">
                                         <i class="fas fa-network-wired"></i>
                                     </div>
@@ -776,7 +778,7 @@
                 },
                 'drive-eude': {
                     title: 'Certificación Internacional EUDE',
-                    url: 'https://drive.google.com/file/d/TU_ID_DE_DRIVE_AQUÍ/preview'
+                    url: 'https://drive.google.com/file/d/1zgHCKRRC0tJYOod5e-yrMTtxNrBDHcSr/preview'
                 },
                 'drive-redes': {
                     title: 'Gestión de Redes y Telecomunicaciones (En curso)',
@@ -799,7 +801,7 @@
                 if (docData) {
                     titleElem.textContent = docData.title;
                     iframe.src = docData.url;
-                    externalLink.href = docData.url.replace('/preview', '/view'); // Enlace directo para abrir en pestaña nueva si lo desean
+                    externalLink.href = docData.url.replace('/preview', '/preview'); // Enlace directo para abrir en pestaña nueva si lo desean
                     
                     modal.classList.add('active'); // Clase CSS para mostrar con animación
                     document.body.style.overflow = 'hidden'; // Evita el scroll del fondo

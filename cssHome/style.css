@@ -1048,6 +1048,10 @@ main {
     --watermark-img: url('../img/LogoNexoForce.png'); /* Reemplaza con tu ruta real */
 }
 
+.project-card-link.bg-Judicial {
+    --watermark-img: url('../img/JudicialMarc.png'); /* Reemplaza con tu ruta real */
+}
+
 /* ==========================================================================
    7. SECCIÓN DE EDUCACIÓN (Arquitectura Escalable por Niveles Académicos)
    ========================================================================== */
